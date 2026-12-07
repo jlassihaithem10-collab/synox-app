@@ -1,0 +1,5 @@
+# Netlify : le site public est le dossier site/ (pas de build).
+[build]
+  base = "site"
+  publish = "."
+  command = ""
